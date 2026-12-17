@@ -4,8 +4,8 @@ const http = require('http');
 const { Server } = require('socket.io');
 const mineflayer = require('mineflayer');
 
-const serverHost = process.env.SERVER_HOST || 'DOOMS_DAY_REBORN.aternos.me';
-const serverPort = parseInt(process.env.SERVER_PORT || '59173', 10);
+const serverHost = CsDosAmigos-k6LW.aternos.me || 'CsDosAmigos-k6LW.aternos.me';
+const serverPort = parseInt(process.env.SERVER_PORT || '19132', 10);
 const botUsername = process.env.BOT_USERNAME || '247_Monitor';
 const minecraftVersion = process.env.MC_VERSION || false;
 const reconnectInterval = parseInt(process.env.RECONNECT_INTERVAL_MS || '40000', 10);
@@ -27,7 +27,7 @@ app.get('/health', (req, res) => {
     status: 'ok',
     botRunning: bot !== null,
     botUsername: bot && bot.player ? bot.username : null,
-    target: `${serverHost}:${serverPort}`,
+    target: `${serverHos}:${serverPort}`,
   });
 });
 
